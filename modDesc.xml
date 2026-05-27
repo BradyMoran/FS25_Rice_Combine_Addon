@@ -8,9 +8,9 @@
 <de>Einfache Reisausrüstung</de>
 </title>
 <description>
-<en>Allows standard rice to be planted with regular seeders/planters and harvested with regular combines and grain headers.</en>
-<fr>Permet de planter du riz standard avec des semoirs/planteuses ordinaires et de le récolter avec des moissonneuses-batteuses et des barres de coupe à grains ordinaires.</fr>
-<de>Ermöglicht das Pflanzen von Standardreis mit normalen Sämaschinen/Pflanzmaschinen und die Ernte mit normalen Mähdreschern und Schneidwerken.</de>
+<en>Allows standard rice to be planted with regular seeders/planters and harvested with regular combines and grain headers. NOTE: The game does not allow standard planters and seeders to operate in a flooded field. To utilize this mod, plant rice in the dry rice field and then flood the field. This will not damage the crop.</en>
+<fr>Permet de planter du riz standard avec des semoirs/planteuses ordinaires et de le récolter avec des moissonneuses-batteuses et des barres de coupe à grains ordinaires. REMARQUE: Le jeu ne permet pas aux semoirs et planteuses standard de fonctionner dans un champ inondé. Pour utiliser ce mod, plantez le riz dans le champ de riz sec, puis inondez le champ. Cela n'endommagera pas la culture.</fr>
+<de>Ermöglicht das Pflanzen von Standardreis mit normalen Sämaschinen/Pflanzmaschinen und die Ernte mit normalen Mähdreschern und Schneidwerken. HINWEIS: Das Spiel erlaubt es nicht, dass Standard-Sämaschinen und -Pflanzmaschinen in einem überfluteten Feld arbeiten. Um diesen Mod zu nutzen, pflanzen Sie Reis in das trockene Reisfeld und überfluten Sie das Feld anschließend. Dies wird die Ernte nicht beschädigen.</de>
 </description>
 <iconFilename>icon.png</iconFilename>
 <fruitTypes filename="fruitTypes.xml" />
