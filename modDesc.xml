@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="108">
+<author>JM Mods</author>
+<version>1.0.0.0</version>
+<title>
+<en>Simple Rice Equipment</en>
+<fr>Équipement simple pour le riz</fr>
+<de>Einfache Reisausrüstung</de>
+</title>
+<description>
+<en>Allows standard rice to be planted with regular seeders/planters and harvested with regular combines and grain headers.</en>
+<fr>Permet de planter du riz standard avec des semoirs/planteuses ordinaires et de le récolter avec des moissonneuses-batteuses et des barres de coupe à grains ordinaires.</fr>
+<de>Ermöglicht das Pflanzen von Standardreis mit normalen Sämaschinen/Pflanzmaschinen und die Ernte mit normalen Mähdreschern und Schneidwerken.</de>
+</description>
+<iconFilename>icon.png</iconFilename>
+<fruitTypes filename="fruitTypes.xml" />
+<fillTypes filename="fillTypes.xml" />
+</modDesc>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map>
+    <fillTypeCategories>
+        <!-- Adds rice to standard combine grain tanks -->
+        <fillTypeCategory name="combine">RICE</fillTypeCategory>
+    </fillTypeCategories>
+</map>

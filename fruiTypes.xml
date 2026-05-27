@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<map>
+    <fruitTypeCategories>
+        <!-- Adds rice to standard seeders -->
+        <fruitTypeCategory name="sowingMachine">RICE</fruitTypeCategory>
+        
+        <!-- Adds rice to precision planters -->
+        <fruitTypeCategory name="planter">RICE</fruitTypeCategory>
+        
+        <!-- Adds rice to standard combine headers -->
+        <fruitTypeCategory name="grainHeader">RICE</fruitTypeCategory>
+    </fruitTypeCategories>
+</map>
